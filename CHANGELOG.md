@@ -7,12 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
-- Add git-cliff configuration for CHANGELOG.md
-- Add README and CHANGELOG for learning fork
-
 ### Changed
-- Regenerate CHANGELOG.md with git-cliff
+- Add initial fork setup and notes by @Carlosespicur in [#1](https://github.com/Carlosespicur/tokamak/pull/1)
+
+### New Contributors
+* @Carlosespicur made their first contribution in [#1](https://github.com/Carlosespicur/tokamak/pull/1)
 
 ## [1.0.5] - 2010-03-22
 
