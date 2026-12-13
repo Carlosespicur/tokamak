@@ -11,3 +11,7 @@ there are no virtual functions at all. The rationale behind this design decision
 is that on some platforms virtual function calls are very costly due to limited
 cache space. Thus, we have taken care that Tokamak does not create virtual
 function call overhead.
+
+![Screenshot 1](images/scr1.png)
+![Screenshot 2](images/scr2.png)
+![Screenshot 3](images/scr3.png)

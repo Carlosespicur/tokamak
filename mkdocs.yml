@@ -38,5 +38,8 @@ nav:
 
 markdown_extensions:
   - admonition
-  - pymdownx.highlight # Syntax highlighting
-  - pymdownx.superfences # Improved fenced code blocks
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
+  - pymdownx.highlight
+  - pymdownx.superfences
