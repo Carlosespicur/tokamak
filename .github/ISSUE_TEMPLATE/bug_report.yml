@@ -1,0 +1,54 @@
+name: Bug report
+description: Report something that does not build or does not behave as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the sample application or a minimal code snippet.
+      value: |
+        1.
+        2.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Error messages, logs or screenshots.
+  - type: input
+    id: os
+    attributes:
+      label: OS
+  - type: input
+    id: compiler
+    attributes:
+      label: Compiler and version
+  - type: input
+    id: ref
+    attributes:
+      label: Branch or commit
+  - type: dropdown
+    id: legacy
+    attributes:
+      label: Also happens on the `legacy` branch
+      options:
+        - Not checked
+        - "Yes"
+        - "No"
+      default: 0
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Possible cause, related issues or anything else.

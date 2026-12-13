@@ -1,0 +1,26 @@
+name: Enhancement
+description: Track pending work, such as an improvement, a refactor or a topic to study
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be done, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      value: "- [ ] "
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: How will you know it is finished?
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: References, ideas or related issues.
