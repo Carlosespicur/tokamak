@@ -28,6 +28,42 @@ March 2010 (library version 1.0.5). Use it as the reference to compare against.
 | `documentation/` | Original HTML documentation and API reference               |
 | `lib/`           | Prebuilt Windows libraries                                  |
 
+## Initial setup
+
+You need Git and Python with [`pipx`](https://pipx.pypa.io/stable/index.html).
+
+1. Clone the repository:
+
+   ```sh
+   git clone https://github.com/Carlosespicur/tokamak.git
+   cd tokamak
+   ```
+
+2. Install [pre-commit](https://pre-commit.com) and enable the Git hooks. This
+   is needed once per clone:
+
+   ```sh
+   pipx install pre-commit
+   pre-commit install --install-hooks 
+   ```
+
+### Commit messages
+
+Commit messages must follow
+[Conventional Commits](https://www.conventionalcommits.org):
+
+```text
+<type>(<optional scope>): <description>
+```
+
+For example, `fix(solver): avoid division by zero`.
+
+### Changelog
+
+[`CHANGELOG.md`](CHANGELOG.md) is generated from the commit messages with
+[git-cliff](https://git-cliff.org) on every push to `main`. Do not edit it by
+hand, as your changes would be overwritten.
+
 ## Building
 
 The original code targets Windows and Visual C++:
