@@ -16,13 +16,16 @@ concurrency:
 jobs:
   changelog:
     name: Update CHANGELOG.md
-    if: github.ref_type == 'branch'
+    # A push made with a deploy key triggers workflows again: skip our own commit.
+    if: github.ref_type == 'branch' && !startsWith(github.event.head_commit.message, 'chore(changelog)')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v6
         with:
           fetch-depth: 0
+          # Deploy key allowed to bypass the rules that protect main.
+          ssh-key: ${{ secrets.CHANGELOG_DEPLOY_KEY }}
 
       - name: Generate the changelog
         uses: orhun/git-cliff-action@v4
@@ -33,7 +36,6 @@ jobs:
           GITHUB_REPO: ${{ github.repository }}
           GITHUB_TOKEN: ${{ github.token }}
 
-      # Pushes made with GITHUB_TOKEN do not trigger workflows, so this cannot loop.
       - name: Commit and push if it changed
         run: |
           if git diff --quiet -- CHANGELOG.md; then
