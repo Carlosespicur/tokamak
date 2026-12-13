@@ -1,17 +1,13 @@
-# Welcome to MkDocs
+# Introduction
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+The Tokamak API exposes two different types of classes. The Interface classes are
+classes of objects which must be created and freed through a Tokamak API function
+or a member function of a Tokamak class. The other group, Peripheral classes,
+consists of ordinary C++ classes which are managed by the API user.
 
-## Commands
-
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
-
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+Note: the Tokamak API is written in C++ and is of an object-oriented design. But
+it keeps the use of virtual class functions to an absolute minimum. Internally,
+there are no virtual functions at all. The rationale behind this design decision
+is that on some platforms virtual function calls are very costly due to limited
+cache space. Thus, we have taken care that Tokamak does not create virtual
+function call overhead.

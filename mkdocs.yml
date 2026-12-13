@@ -11,3 +11,32 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - API reference:
+      - Interface classes:
+          - neRigidBody: api/rigid-body.md
+          - neAnimatedBody: api/animated-body.md
+          - neGeometry: api/geometry.md
+          - neSimulator: api/simulator.md
+          - neSensor: api/sensor.md
+          - neJoint: api/joint.md
+          - neRigidBodyController: api/rigid-body-controller.md
+          - neJointController: api/joint-controller.md
+          - neCollisionTable: api/collision-table.md
+      - Peripheral classes, structures and types:
+          - Types: api/types.md
+          - neCollisionInfo: api/collision-info.md
+          - neSimulatorSizeInfo: api/simulator-size-info.md
+          - neAllocatorAbstract: api/allocator-abstract.md
+          - neAllocatorDefault: api/allocator-default.md
+          - nePerformanceReport: api/performance-report.md
+          - neTriangle: api/triangle.md
+          - neTriangleMesh: api/triangle-mesh.md
+          - Controller callbacks: api/controller-callbacks.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight # Syntax highlighting
+  - pymdownx.superfences # Improved fenced code blocks
