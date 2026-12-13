@@ -1,5 +1,19 @@
 # Introduction
 
+!!! info "Unofficial fork"
+    This is the documentation of an unofficial fork of
+    [Tokamak Physics Engine](https://sourceforge.net/projects/tokamakp/), a
+    real-time physics library for games originally written by David
+    Lam. The fork is for learning purposes and is not affiliated with or
+    endorsed by the original authors.
+
+    The API reference comes from the original documentation. The original code
+    is kept in the
+    [`legacy` branch](https://github.com/Carlosespicur/tokamak/tree/legacy).
+
+    Both the original work and the changes in this fork are available under the
+    BSD or zlib license. See [License](license.md).
+
 The Tokamak API exposes two different types of classes. The Interface classes are
 classes of objects which must be created and freed through a Tokamak API function
 or a member function of a Tokamak class. The other group, Peripheral classes,
