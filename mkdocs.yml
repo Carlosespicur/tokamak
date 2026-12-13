@@ -1,6 +1,9 @@
 site_name: Tokamak Physics Engine documentation
 theme:
   name: material
+  font:
+    text: Inter
+    code: JetBrains Mono
   palette: 
     - scheme: default
       toggle:
