@@ -38,6 +38,7 @@ nav:
           - neTriangle: api/triangle.md
           - neTriangleMesh: api/triangle-mesh.md
           - Controller callbacks: api/controller-callbacks.md
+  - Changelog: changelog.md
 
 markdown_extensions:
   - admonition
@@ -46,3 +47,6 @@ markdown_extensions:
   - pymdownx.blocks.caption
   - pymdownx.highlight
   - pymdownx.superfences
+  - pymdownx.snippets:
+      check_paths: true
+      base_path: !relative $config_dir
