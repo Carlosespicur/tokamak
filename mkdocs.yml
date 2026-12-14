@@ -1,7 +1,7 @@
 site_name: Tokamak Physics Engine documentation
 copyright: >-
   Unofficial fork of Tokamak Physics Engine.
-  Original work Copyright &copy; 2002-2007 David Lam.
+  Original work Copyright &copy; 2002-2007 David Lam, &copy; 2003 Tokamak Limited.
 theme:
   name: material
   font:
