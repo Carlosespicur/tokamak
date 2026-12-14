@@ -25,6 +25,7 @@ March 2010 (library version 1.0.5). Use it as the reference to compare against.
 | `tokamaksrc/`    | Library sources and project files                           |
 | `d3dapp/`        | Direct3D 9 sample applications and their models             |
 | `tools/`         | `adjacency`, a generator of convex hull data                |
+| `docs/`          | Sources of the documentation site                           |
 | `documentation/` | Original HTML documentation and API reference               |
 | `lib/`           | Prebuilt Windows libraries                                  |
 
@@ -66,16 +67,8 @@ hand, as your changes would be overwritten.
 
 ## Building
 
-The original code targets Windows and Visual C++:
-
-- Library: `tokamaksrc/tokamak.sln` (static) or `tokamaksrc/tokamakdll.vcproj` (DLL).
-  A Code::Blocks project (`tokamaksrc/tokamak.cbp`) is also provided.
-- Samples: `d3dapp/d3dapp.sln`, which requires the DirectX 9 SDK.
-- `tokamak-premake.zip` contains Premake scripts and generated project files,
-  contributed by Adrian Boeing.
-
-These instructions describe the files shipped with the original code; this fork
-has not yet verified that they build with current toolchains.
+- [Building the library](docs/getting-started/building.md)
+- [Building the documentation](docs/getting-started/building-docs.md)
 
 ## License
 

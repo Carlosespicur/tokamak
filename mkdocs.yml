@@ -1,0 +1,61 @@
+site_name: Tokamak Physics Engine documentation
+copyright: >-
+  Unofficial fork of Tokamak Physics Engine.
+  Original work Copyright &copy; 2002-2007 David Lam, &copy; 2003 Tokamak Limited.
+theme:
+  name: material
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette: 
+    - scheme: default
+      toggle:
+        icon: material/brightness-7 
+        name: Switch to dark mode
+
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Building library from sources: getting-started/building.md
+    - Building documentation from sources: getting-started/building-docs.md
+  - API reference:
+      - Interface classes:
+          - neRigidBody: api/rigid-body.md
+          - neAnimatedBody: api/animated-body.md
+          - neGeometry: api/geometry.md
+          - neSimulator: api/simulator.md
+          - neSensor: api/sensor.md
+          - neJoint: api/joint.md
+          - neRigidBodyController: api/rigid-body-controller.md
+          - neJointController: api/joint-controller.md
+          - neCollisionTable: api/collision-table.md
+      - Peripheral classes, structures and types:
+          - Types: api/types.md
+          - neCollisionInfo: api/collision-info.md
+          - neSimulatorSizeInfo: api/simulator-size-info.md
+          - neAllocatorAbstract: api/allocator-abstract.md
+          - neAllocatorDefault: api/allocator-default.md
+          - nePerformanceReport: api/performance-report.md
+          - neTriangle: api/triangle.md
+          - neTriangleMesh: api/triangle-mesh.md
+          - Controller callbacks: api/controller-callbacks.md
+  - Changelog: changelog.md
+  - License: license.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.snippets:
+      check_paths: true
+      base_path: !relative $config_dir
