@@ -14,7 +14,7 @@
 #ifndef COLLISION_H
 #define COLLISION_H
 
-#include <math/ne_math.h>
+#include <tokamak/math/ne_math.h>
 
 #include "containers.h"
 #include "scenery.h"

@@ -11,7 +11,7 @@
  *                                                                       *
  *************************************************************************/
 
-#include "tokamak.h"
+#include <tokamak/tokamak.h>
 #include "containers.h"
 #include "scenery.h"
 #include "collision.h"

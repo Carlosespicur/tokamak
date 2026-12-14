@@ -14,7 +14,7 @@
 #ifndef CONSTRAINT_H
 #define CONSTRAINT_H
 
-#include <math/ne_math.h>
+#include <tokamak/math/ne_math.h>
 
 #include "containers.h"
 

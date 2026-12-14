@@ -11,9 +11,9 @@
  *                                                                       *
  *************************************************************************/
 
-#include "math/ne_type.h"
-#include "math/ne_debug.h"
-#include "tokamak.h"
+#include <tokamak/math/ne_type.h>
+#include <tokamak/math/ne_debug.h>
+#include <tokamak/tokamak.h>
 #include "containers.h"
 #include "scenery.h"
 #include "collision.h"
