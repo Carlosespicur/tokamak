@@ -8,12 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- Add Read the Docs link and remove contributors from CHANGELOG.md by @Carlosespicur in [#3](https://github.com/Carlosespicur/tokamak/pull/3)
 - Port legacy documentation to MkDocs by @Carlosespicur in [#2](https://github.com/Carlosespicur/tokamak/pull/2)
 - Add initial fork setup and notes by @Carlosespicur in [#1](https://github.com/Carlosespicur/tokamak/pull/1)
-
-### New Contributors
-* @Carlosespicur made their first contribution in [#2](https://github.com/Carlosespicur/tokamak/pull/2)
-* @github-actions[bot] made their first contribution
 
 ## [1.0.5] - 2010-03-22
 
@@ -27,9 +24,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 
 - Change the D3DXSHADER_DEBUG symbol
 - Put the tokamak_1.0.5a to SVN Repositories
-
-### New Contributors
-* @ made their first contribution
 
 [unreleased]: https://github.com/Carlosespicur/tokamak/compare/v1.0.5...HEAD
 
