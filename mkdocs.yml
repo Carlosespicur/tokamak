@@ -20,6 +20,9 @@ theme:
 
 nav:
   - Home: index.md
+  - Getting Started:
+    - Building library from sources: getting-started/building.md
+    - Building documentation from sources: getting-started/building-docs.md
   - API reference:
       - Interface classes:
           - neRigidBody: api/rigid-body.md
@@ -51,6 +54,8 @@ markdown_extensions:
   - pymdownx.blocks.caption
   - pymdownx.highlight
   - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
   - pymdownx.snippets:
       check_paths: true
       base_path: !relative $config_dir
