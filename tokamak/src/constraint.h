@@ -11,6 +11,13 @@
  *                                                                       *
  *************************************************************************/
 
+#ifndef CONSTRAINT_H
+#define CONSTRAINT_H
+
+#include <math/ne_math.h>
+
+#include "containers.h"
+
 class _neConstraint;
 class neRigidBodyBase;
 class neRigidBody_;
@@ -335,3 +342,4 @@ public:
 	void RemoveAll();
 };
 
+#endif // CONSTRAINT_H

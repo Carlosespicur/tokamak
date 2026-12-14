@@ -107,6 +107,7 @@ u64 getTicksPerSecond()
 	return freq;
 }
 */
+#ifdef _WIN32
 nePerformanceData * nePerformanceData::Create()
 {
 	return new nePerformanceData;
@@ -263,3 +264,5 @@ void nePerformanceData::UpdateTerrainCulling()
 {
 	terrainCulling += GetCount();
 }
+
+#endif // _WIN32

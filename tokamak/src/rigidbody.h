@@ -14,6 +14,10 @@
 #ifndef RIGIDBODY_H
 #define RIGIDBODY_H
 
+#include "collision.h"
+#include "constraint.h"
+#include "containers.h"
+
 #pragma inline_depth( 8 )
 
 #define MAX_RB_STATES 1

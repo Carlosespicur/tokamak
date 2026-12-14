@@ -11,6 +11,9 @@
  *                                                                       *
  *************************************************************************/
 
+#ifdef _WIN32
+#include <windows.h>
+
 class nePerformanceDataWin32: public nePerformanceData
 {
 public:
@@ -22,3 +25,4 @@ public:
 
 	LARGE_INTEGER counter;
 };
+#endif

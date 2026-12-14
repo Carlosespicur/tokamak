@@ -14,6 +14,8 @@
 #ifndef SIMULATOR_H
 #define SIMULATOR_H
 
+#include "stack.h"
+
 #define DEFAULT_CONSTRAINT_EPSILON 0.001f
 
 #define DEFAULT_CONSTRAINT_ITERATION 4
