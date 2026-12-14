@@ -70,6 +70,10 @@ hand, as your changes would be overwritten.
 - [Building the library](docs/getting-started/building.md)
 - [Building the documentation](docs/getting-started/building-docs.md)
 
+## Read the Docs
+
+Check deployed documentation [here](https://tokamak-engine.readthedocs.io/en/latest/).
+
 ## License
 
 Tokamak Physics Engine is Copyright (c) 2002-2007, David Lam. It can be
