@@ -50,7 +50,7 @@ Use these functions to specify and retrieve the reference frame of the joint. Th
 void SetJointFrameWorld(const neT3 & frame);
 ```
 
-Use this function to specify the joint's frame in world coordinate. To use this function, typically the two bodies of the joint would already be positioned correctly in relation to each other in world co-ordinates.
+Use this function to specify the joint's frame in world coordinate. To use this function, typically the two bodies of the joint would already be positioned correctly in relation to each other in world coordinates.
 
 ## SetJointLength, GetJointLength
 
@@ -107,7 +107,7 @@ void SetIteration(s32 i);
 s32 GetIteration();
 ```
 
-These functions relate to the accuracy of the solution of the joint. Generally, lower accuracy results in faster simulation, but may be prone to side effects if the accuracy is too low. Epsilon specifies the early-exit theshold for the constraint solver. Iteration relates to the number of iterations the solver will use to solve the constraint. Setting the epsilon to 0 means the solver will always perform the specified number of iterations and will not exit early.
+These functions relate to the accuracy of the solution of the joint. Generally, lower accuracy results in faster simulation, but may be prone to side effects if the accuracy is too low. Epsilon specifies the early-exit threshold for the constraint solver. Iteration relates to the number of iterations the solver will use to solve the constraint. Setting the epsilon to 0 means the solver will always perform the specified number of iterations and will not exit early.
 
 ## AddController, RemoveController, BeginIterateController, GetNextController
 

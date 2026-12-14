@@ -16,7 +16,7 @@ void SetInertiaTensor(const neM3 & tensor);
 void SetInertiaTensor(const neV3 & tensor);
 ```
 
-Set and retrieve the body's mass inertia tensor. This property is analagous to mass, but effects the rotational behaviour. Use utility functions such as neBoxInertiaTensor to help you set this value.
+Set and retrieve the body's mass inertia tensor. This property is analogous to mass, but effects the rotational behaviour. Use utility functions such as neBoxInertiaTensor to help you set this value.
 
 ## SetCollisionID, GetCollisionID
 
@@ -46,7 +46,7 @@ void BeginIterateGeometry();
 neGeometry * GetNextGeometry();
 ```
 
-Use these functions to create and retrieve neGeometry objects for the rigid body. The collection neGeometry belonging to a rigid body defines the body's collision boundary. It also defines the rigid body's breaking behaviour. A rigid body can also exist and be simulated without any neGeomtry assigned to it; it just won't collide with anything in the simulation. All neGeometry objects within a rigid body will be freed automatcally when the rigid body is freed. See also [`neGeometry`](geometry.md).
+Use these functions to create and retrieve neGeometry objects for the rigid body. The collection neGeometry belonging to a rigid body defines the body's collision boundary. It also defines the rigid body's breaking behaviour. A rigid body can also exist and be simulated without any neGeometry assigned to it; it just won't collide with anything in the simulation. All neGeometry objects within a rigid body will be freed automatically when the rigid body is freed. See also [`neGeometry`](geometry.md).
 
 ## BreakGeometry
 
@@ -124,7 +124,7 @@ neV3 GetTorque();
 
 Set and retrieve the force/torque acting on the rigid body. A force will accelerate the rigid body's velocity. A torque will accelerate the rigid body's angular velocity. When the force is applied at a point other than the Center of Mass of the rigid body, it will also produce a torque, hence the second SetForce function, where pos is defined in world coordinates.
 
-The force/torque will be apply continously. To apply no force/torque to the rigid body set the value to zero.
+The force/torque will be apply continuously. To apply no force/torque to the rigid body set the value to zero.
 
 ## ApplyImpulse, ApplyTwist
 

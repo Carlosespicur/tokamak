@@ -7,7 +7,7 @@ void SetCollisionID(s32 cid);
 s32 GetCollisionID();
 ```
 
-Set and retrieve the collision ID of the animated body. The collision ID, along with the neCollisionTable, determines how the animated body will respond when a collision has occured with other objects in the simulation. See also [`neCollisionTable`](collision-table.md).
+Set and retrieve the collision ID of the animated body. The collision ID, along with the neCollisionTable, determines how the animated body will respond when a collision has occurred with other objects in the simulation. See also [`neCollisionTable`](collision-table.md).
 
 ## SetUserData, GetUserData
 
@@ -42,7 +42,7 @@ void BeginIterateGeometry();
 neGeometry * GetNextGeometry();
 ```
 
-Use these functions to create and retrieve neGeometry objects for the animated body. The collection neGeometry, belonging to an animated body, defines the body's collision boundary. It also defines the animated body's breaking behaviour. An animated body can also exist without any neGeomtry assigned to it; it just wont collide with anything in the simulation. All neGeometry objects within an animated body will be freed automatcally when the animated body is freed. See also [`neGeometry`](geometry.md).
+Use these functions to create and retrieve neGeometry objects for the animated body. The collection neGeometry, belonging to an animated body, defines the body's collision boundary. It also defines the animated body's breaking behaviour. An animated body can also exist without any neGeometry assigned to it; it just won't collide with anything in the simulation. All neGeometry objects within an animated body will be freed automatically when the animated body is freed. See also [`neGeometry`](geometry.md).
 
 ## BreakGeometry
 

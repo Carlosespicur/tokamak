@@ -30,7 +30,7 @@ Pointer to the array of triangles.
 s32 triangleCount;
 ```
 
-Number of triangles in the traingle array.
+Number of triangles in the triangle array.
 
 Use this class to supply neSimulator with terrain mesh data.
 
