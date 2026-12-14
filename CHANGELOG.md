@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Port legacy documentation to MkDocs by @Carlosespicur in [#2](https://github.com/Carlosespicur/tokamak/pull/2)
 - Add initial fork setup and notes by @Carlosespicur in [#1](https://github.com/Carlosespicur/tokamak/pull/1)
 
+### Fixed
+- Remove binaries by @Carlosespicur in [#4](https://github.com/Carlosespicur/tokamak/pull/4)
+
 ## [1.0.5] - 2010-03-22
 
 ### Added
