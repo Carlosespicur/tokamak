@@ -5,14 +5,13 @@ To compile the library, CMake (3.25 or newer) should be installed in your system
 From the repository's root, run the following commands:
 
 ```sh
-cd tokamak
 cmake --preset <config-preset-name>
 cmake --build --preset <build-preset-name>
 ```
 
-Outputs files will be generated in `tokamak/build/<preset-name>/` folder.
+Outputs files will be generated in `build/<preset-name>/` folder.
 
-Supported presets are listed below. See `tokamak/CMakePresets.json` file for more information:
+Supported presets are listed below. See `CMakePresets.json` file for more information:
 
 ## Configuration presets
 
