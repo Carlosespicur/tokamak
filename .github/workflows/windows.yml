@@ -1,0 +1,23 @@
+name: Windows CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows-ci:
+    strategy:
+      matrix:
+        cmake-build: ["windows-debug", "windows-release"]  
+        
+    uses: ./.github/workflows/reusable-ci.yml
+    with:
+      runner: windows-2025-vs2026
+      branch: ${{github.ref}}
+      cmake-config-preset: "windows-msvc"
+      cmake-build-preset: ${{matrix.cmake-build}}
