@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   spelling:
-    name: Check the spelling
+    name: Spelling
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -24,7 +24,7 @@ jobs:
         run: pipx run pre-commit run codespell --all-files --show-diff-on-failure
 
   build:
-    name: Build the site
+    name: Build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
