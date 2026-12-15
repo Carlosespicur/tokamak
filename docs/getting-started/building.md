@@ -1,13 +1,32 @@
 # Building the library
 
-The original code targets Windows and Visual C++:
+To compile the library, CMake (3.25 or newer) should be installed in your system.
 
-- Library: `tokamaksrc/tokamak.sln` (static) or `tokamaksrc/tokamakdll.vcproj`
-  (DLL). A Code::Blocks project (`tokamaksrc/tokamak.cbp`) is also provided.
-- Samples: `d3dapp/d3dapp.sln`, which requires the DirectX 9 SDK.
-- `tokamak-premake.zip` contains Premake scripts and generated project files,
-  contributed by Adrian Boeing.
+From the repository's root, run the following commands:
 
-!!! warning
-    These instructions describe the files shipped with the original code. This
-    fork has not yet verified that they build with current toolchains.
+```sh
+cd tokamak
+cmake --preset <config-preset-name>
+cmake --build --preset <build-preset-name>
+```
+
+Outputs files will be generated in `tokamak/build/<preset-name>/` folder.
+
+Supported presets are listed below. See `tokamak/CMakePresets.json` file for more information:
+
+## Configuration presets
+
+| Preset | Platform |
+| --- | --- |
+| `linux-debug` | Linux |
+| `linux-release` | Linux |
+| `windows-msvc` | Windows, Visual Studio 2022 |
+
+## Build presets
+
+| Preset | Required configuration preset | Platform |
+| --- | --- | --- |
+| `linux-debug` | `linux-debug` | Linux |
+| `linux-release` | `linux-release` | Linux |
+| `windows-debug` | `windows-msvc` | Windows, Visual Studio 2022 |
+| `windows-msvc` | `windows-msvc` | Windows, Visual Studio 2022 |
