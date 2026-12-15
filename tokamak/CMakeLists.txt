@@ -37,3 +37,10 @@ add_library(${PROJECT_NAME}
 target_include_directories(${PROJECT_NAME} PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
+
+if(MSVC)
+    # Options from the original tokamak.vcproj
+    # TODO: check if they are necessary or not
+    target_compile_definitions(${PROJECT_NAME} PRIVATE _CRT_SECURE_NO_DEPRECATE)
+    target_compile_options(${PROJECT_NAME} PRIVATE /W3 /GS- /GR- /EHs-c-)
+endif()
