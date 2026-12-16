@@ -25,6 +25,7 @@
 #include "simulator.h"
 #include "perflinux.h"
 
+#ifdef __unix__
 #include <sys/time.h>
 
 nePerformanceData * nePerformanceData::Create()
@@ -111,3 +112,4 @@ void nePerformanceData::UpdateTerrainCulling()
 {
 	terrainCulling += GetCount();
 }
+#endif // __unix__

@@ -10,7 +10,10 @@
  * LICENSE.TXT for more details.                                         *
  *                                                                       *
  *************************************************************************/
+#ifndef PERFLINUX_H
+#define PERFLINUX_H
 
+#ifdef __unix__
 class nePerformanceDataLinux: public nePerformanceData
 {
 public:
@@ -22,3 +25,7 @@ public:
 
 	s64 counter;
 };
+
+#endif // __unix__
+
+#endif // PERFLINUX_H
