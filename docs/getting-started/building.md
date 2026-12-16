@@ -19,7 +19,7 @@ Supported presets are listed below. See `CMakePresets.json` file for more inform
 | --- | --- |
 | `linux-debug` | Linux |
 | `linux-release` | Linux |
-| `windows-msvc` | Windows, Visual Studio 2022 |
+| `windows-msvc` | Windows, Visual Studio 2026 |
 
 ## Build presets
 
@@ -27,5 +27,5 @@ Supported presets are listed below. See `CMakePresets.json` file for more inform
 | --- | --- | --- |
 | `linux-debug` | `linux-debug` | Linux |
 | `linux-release` | `linux-release` | Linux |
-| `windows-debug` | `windows-msvc` | Windows, Visual Studio 2022 |
-| `windows-msvc` | `windows-msvc` | Windows, Visual Studio 2022 |
+| `windows-debug` | `windows-msvc` | Windows, Visual Studio 2026 |
+| `windows-msvc` | `windows-msvc` | Windows, Visual Studio 2026 |
