@@ -28,4 +28,4 @@ Supported presets are listed below. See `CMakePresets.json` file for more inform
 | `linux-debug` | `linux-debug` | Linux |
 | `linux-release` | `linux-release` | Linux |
 | `windows-debug` | `windows-msvc` | Windows, Visual Studio 2026 |
-| `windows-msvc` | `windows-msvc` | Windows, Visual Studio 2026 |
+| `windows-release` | `windows-msvc` | Windows, Visual Studio 2026 |
