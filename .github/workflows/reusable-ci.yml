@@ -1,0 +1,38 @@
+name: Reusable linux workflow
+
+on:
+  workflow_call:
+    inputs:
+      runner:
+        description: "The runner to use for jobs"
+        required: true
+        type: string
+      branch:
+        description: "The repository's branch to use"
+        required: false
+        type: string
+        default: "main"
+      cmake-config-preset:
+        description: "The cmake preset to use for configuring the project"
+        required: true
+        type: string
+      cmake-build-preset:
+        description: "The cmake preset to use for building the project"
+        required: true
+        type: string
+
+jobs:
+  build:
+    name: Build
+    runs-on: ${{inputs.runner}}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: ${{inputs.branch}}
+      - name: Configure CMake project
+        run: >
+          cmake --preset ${{inputs.cmake-config-preset}}
+      - name: Build CMake project
+        run: >
+          cmake --build --preset ${{inputs.cmake-build-preset}}

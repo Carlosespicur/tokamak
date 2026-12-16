@@ -1,0 +1,26 @@
+name: Linux CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: linux-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  linux-ci:
+    strategy:
+      matrix:
+        include:
+          - cmake-config: "linux-debug"
+            cmake-build: "linux-debug"
+          - cmake-config: "linux-release"
+            cmake-build: "linux-release"
+    uses: ./.github/workflows/reusable-ci.yml
+    with:
+      runner: ubuntu-26.04
+      branch: ${{github.ref}}
+      cmake-config-preset: ${{matrix.cmake-config}}
+      cmake-build-preset: ${{matrix.cmake-build}}

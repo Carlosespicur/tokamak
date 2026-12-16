@@ -22,7 +22,7 @@ March 2010 (library version 1.0.5). Use it as the reference to compare against.
 | Path             | Contents                                                    |
 | ---------------- | ----------------------------------------------------------- |
 | `include/`       | Public headers          |
-| `tokamaksrc/`    | Library sources and project files                           |
+| `src/`           | Library sources and project files                           |
 | `d3dapp/`        | Direct3D 9 sample applications and their models             |
 | `tools/`         | `adjacency`, a generator of convex hull data                |
 | `docs/`          | Sources of the documentation site                           |
