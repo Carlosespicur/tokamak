@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- Add build improvements and cmake configuration by @Carlosespicur in [#5](https://github.com/Carlosespicur/tokamak/pull/5)
 - Add Read the Docs link and remove contributors from CHANGELOG.md by @Carlosespicur in [#3](https://github.com/Carlosespicur/tokamak/pull/3)
 - Port legacy documentation to MkDocs by @Carlosespicur in [#2](https://github.com/Carlosespicur/tokamak/pull/2)
 - Add initial fork setup and notes by @Carlosespicur in [#1](https://github.com/Carlosespicur/tokamak/pull/1)
